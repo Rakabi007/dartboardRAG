@@ -122,8 +122,8 @@ Where $w_r$ is `relevance_weight` and $w_d$ is `diversity_weight`.
 
 1.  **Clone the Repository & Navigate**:
     ```bash
-    git clone https://github.com/your-repo/dartboard-rag.git
-    cd dartboard-rag
+    https://github.com/Rakabi007/dartboardRAG.git
+    cd dartboardRAG
     ```
 
 2.  **Create and Activate Virtual Environment**:
